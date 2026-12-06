@@ -12,6 +12,20 @@ print("""<!DOCTYPE html>
 """)
 
 
+print("""
+<div>
+        <h3>Molly/video</h3>
+
+<video controls src="Molly/outgivet/hot_asphalt_mia_engdahl_1995_240p_med_ljud.mp4"></video>
+            <a href="Molly/outgivet/hot_asphalt_mia_engdahl_1995_240p_med_ljud.mp4">hot_asphalt_mia_engdahl_1995_240p_med_ljud.mp4</a>
+            <br/>
+            
+</div>
+""")
+
+
+
+
 for band in bands:
     albums = glob.glob(f"{band}/*")
     for album in albums:
